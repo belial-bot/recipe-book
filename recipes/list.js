@@ -10,4 +10,5 @@ window.RECIPE_FILES = [
   "gruener-chili-bohneneintopf",
   "olivenoel-zitronenkuchen",
   "kuerbis-quiche",
+  "pommes-airfryer",
 ];
