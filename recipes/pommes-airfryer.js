@@ -30,7 +30,7 @@ recipe({
   // der Rezeptseite. Das erste ist das Titelbild — es steht auf der
   // Übersichtskarte. Liste leer lassen -> ein Platzhalter wird gezeichnet.
   images: [
-    // "assets/images/miso-aubergine-1.jpg",
+    "assets/images/miso-aubergine-1.jpg",
   ],
 
   // Bezugsgröße. Alle Mengen skalieren von dieser Zahl aus.
@@ -51,12 +51,12 @@ recipe({
   // OPTIONAL. Ganzer Block löschbar — dann erscheint kein Nährwert-Abschnitt.
   // Werte pro Portion; die Seite rechnet sie auf die eingestellte
   // Portionszahl hoch. Einzelne Zeilen weglassen ist ebenfalls in Ordnung.
-  nutrition: {
-    kcal: 320,
-    protein: 8,
-    carbs: 34,
-    fat: 16,
-  },
+  // nutrition: {
+    // kcal: 320,
+    // protein: 8,
+    // carbs: 34,
+    // fat: 16,
+  // },
 
   // Zwei Schreibweisen:
   //   { qty: 200, unit: "g", name: "Mehl", note: "gesiebt" }  <- skaliert mit
