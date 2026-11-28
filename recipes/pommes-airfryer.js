@@ -30,7 +30,7 @@ recipe({
   // der Rezeptseite. Das erste ist das Titelbild — es steht auf der
   // Übersichtskarte. Liste leer lassen -> ein Platzhalter wird gezeichnet.
   images: [
-    "assets/images/miso-aubergine-1.jpg",
+    "assets/images/pommes-airfryer-1.jpg",
   ],
 
   // Bezugsgröße. Alle Mengen skalieren von dieser Zahl aus.
